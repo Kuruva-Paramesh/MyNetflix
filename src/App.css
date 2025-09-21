@@ -1,0 +1,25 @@
+body{
+  background-color:black;
+}
+.body2{
+  background-color:black;
+}
+.body1{
+  background-image: url("assets/images/netflix.jpg");
+  background-color:rgba(0,0,0,0.8);
+  background-blend-mode:darken;
+  background-repeat:no-repeat;
+  margin:0px;
+
+}
+@media(max-width:600px){
+  body{
+  text-align:center;
+  background-color:black;
+  padding:10px;
+  }
+  input::placeholder{
+    color:white;
+  }
+
+}

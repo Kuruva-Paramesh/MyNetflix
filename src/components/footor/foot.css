@@ -1,0 +1,84 @@
+details{
+    width:86%;
+    color:white;
+    margin:40px;
+    box-shadow:0 0 10px gray;
+    padding:10px;
+    text-align:justify;
+    background-color:black;
+
+
+    
+}
+summary{
+    padding:10px;
+    box-shadow:0 0 10px gray;
+    list-style:none;
+    cursor:pointer;
+    display:flex;
+    justify-content:space-between;
+    background-color:gray;
+
+
+
+}
+.foot{
+    margin-left:10%;
+}
+.head1{
+    text-align:left;
+    margin-left:13%;
+}
+.btn1{
+font-size:50px;
+background:none;
+color:white;
+border:none;
+}
+.com1{
+    height:80px;
+    text-align:center;
+}
+.com1 input{
+    height:50px;
+    color:white;
+}
+.com1 button{
+    height:58px;
+}
+.address{
+    display:flex;
+    justify-content:space-evenly;
+    padding:20px;
+
+}
+.address p a{
+    color:white;
+}
+.ques{
+    text-align:left;
+    margin-left:13%;
+}
+h4{
+    margin-left:12%;
+}
+details :hover{
+    background-color:rgba(72, 69, 69, 0.8);
+}
+input::placeholder{
+    color:white;
+  }
+@media(max-width:600px){
+    .foot{
+        margin-right:20%;
+        margin-left:0px;
+        margin-bottom:5px;
+    }
+    .ques{
+        margin-top:50px;
+    }
+    .com1{
+        margin-left:16%;
+        text-align:center;
+    }
+}
